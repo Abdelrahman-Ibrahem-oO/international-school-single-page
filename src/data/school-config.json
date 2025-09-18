@@ -1,0 +1,252 @@
+{
+    "page": {
+      "title": "Total School - Primary School",
+      "layout": "single-page",
+      "theme": {
+        "colors": {
+          "primary": "#f7a600",
+          "secondary": "#1d70b8",
+          "accent": "#34a853",
+          "background": "#ffffff",
+          "text": "#333333",
+          "lightGray": "#f9f9f9"
+        },
+        "fonts": {
+          "heading": "Poppins, sans-serif",
+          "body": "Roboto, sans-serif"
+        },
+        "buttons": {
+          "style": "rounded",
+          "hoverEffect": "shadow-scale"
+        },
+        "animations": {
+          "hover": {
+            "scale": true,
+            "glow": true
+          },
+          "scroll": {
+            "fadeIn": true,
+            "slideUp": true,
+            "parallax": true
+          },
+          "tilt": {
+            "enabled": true,
+            "maxTilt": 10,
+            "glare": true
+          },
+          "glitch": {
+            "enabled": true,
+            "intensity": "subtle"
+          },
+          "inertiaScroll": true
+        }
+      },
+      "sections": [
+        {
+          "type": "header",
+          "logo": "assets/logo.png",
+          "menu": ["Home", "Courses", "Academics", "Shortcodes", "Post Types"],
+          "topbar": {
+            "phone": "1-888-123-456",
+            "email": "school@gmail.com",
+            "social": ["facebook", "twitter", "linkedin"]
+          },
+          "animation": { "stickyReveal": true }
+        },
+        {
+          "type": "hero",
+          "backgroundImage": "assets/hero-kids.jpg",
+          "heading": "WELCOME TO THE BEST SCHOOL",
+          "textColor": "#ff5722",
+          "style": {
+            "align": "center",
+            "overlay": "none"
+          },
+          "animation": {
+            "text": "fadeInDown",
+            "image": "zoomIn"
+          }
+        },
+        {
+          "type": "intro",
+          "title": "We are London based Primary School focused on excellence.",
+          "columns": [
+            {
+              "icon": "community.png",
+              "title": "Community",
+              "text": "Learn ipsum dolor sit amet, consectetur adipiscing elit."
+            },
+            {
+              "icon": "parents.png",
+              "title": "Parents",
+              "text": "Learn ipsum dolor sit amet, consectetur adipiscing elit."
+            },
+            {
+              "icon": "students.png",
+              "title": "Students",
+              "text": "Learn ipsum dolor sit amet, consectetur adipiscing elit."
+            }
+          ],
+          "animation": { "scroll": "slideUp" }
+        },
+        {
+          "type": "features",
+          "cards": [
+            {
+              "icon": "books.png",
+              "title": "Books & Library",
+              "description": "Lorem ipsum dolor sit amet, consectetur.",
+              "hoverEffect": "tilt"
+            },
+            {
+              "icon": "certification.png",
+              "title": "Certification",
+              "description": "Lorem ipsum dolor sit amet, consectetur.",
+              "hoverEffect": "tilt"
+            },
+            {
+              "icon": "teachers.png",
+              "title": "Great Teachers",
+              "description": "Lorem ipsum dolor sit amet, consectetur.",
+              "hoverEffect": "tilt"
+            },
+            {
+              "icon": "online-courses.png",
+              "title": "Online Courses",
+              "description": "Lorem ipsum dolor sit amet, consectetur.",
+              "hoverEffect": "tilt"
+            }
+          ]
+        },
+        {
+          "type": "stats",
+          "backgroundImage": "assets/school-supplies.jpg",
+          "title": "More than 70 Years of Experience",
+          "items": [
+            { "value": "100%", "label": "Passage to Universities" },
+            { "value": "126", "label": "People Working" },
+            { "value": "2480", "label": "Students Enrolled" },
+            { "value": "72", "label": "Years of Experience" },
+            { "value": "7856", "label": "Happy Smiles" }
+          ],
+          "cta": {
+            "text": "Apply Letter for Admission to Primary School",
+            "link": "#"
+          },
+          "animation": { "counterUp": true }
+        },
+        {
+          "type": "school-life",
+          "title": "Our School Life",
+          "tabs": ["News", "Events", "Courses", "Donations", "Teachers"],
+          "cards": [
+            {
+              "image": "assets/news1.jpg",
+              "title": "Hard Work is What Brings Great Results Here",
+              "date": "Jan 14, 2016"
+            },
+            {
+              "image": "assets/news2.jpg",
+              "title": "Knowledge Exchange, Student Meeting and Games",
+              "date": "Feb 12, 2016"
+            },
+            {
+              "image": "assets/news3.jpg",
+              "title": "Students Have Enough Time To Enjoy the Summer Holidays",
+              "date": "Mar 09, 2016"
+            },
+            {
+              "image": "assets/news4.jpg",
+              "title": "2016–2017 Primary School Menu",
+              "date": "Apr 21, 2016"
+            }
+          ],
+          "animation": { "scroll": "fadeIn" }
+        },
+        {
+          "type": "media-gallery",
+          "title": "Our Media",
+          "images": [
+            "assets/gallery1.jpg",
+            "assets/gallery2.jpg",
+            "assets/gallery3.jpg",
+            "assets/gallery4.jpg",
+            "assets/gallery5.jpg"
+          ],
+          "animation": { "hover": "zoom" }
+        },
+        {
+          "type": "newsletter",
+          "title": "Subscribe To Our Newsletter",
+          "inputPlaceholder": "Your email",
+          "buttonText": "Subscribe",
+          "animation": { "scroll": "bounceIn" }
+        },
+        {
+          "type": "info-blocks",
+          "title": "Additional Information",
+          "blocks": [
+            { "icon": "pricing.png", "title": "Pricing Plans" },
+            { "icon": "admission.png", "title": "Admission" },
+            { "icon": "about.png", "title": "About Us" },
+            { "icon": "faq.png", "title": "FAQ" }
+          ],
+          "animation": { "hover": "tilt" }
+        },
+        {
+          "type": "testimonials",
+          "title": "Parents Testimonials",
+          "testimonials": [
+            {
+              "name": "Grace Hall",
+              "role": "Manager",
+              "text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit."
+            },
+            {
+              "name": "Connor Walker",
+              "role": "Manager",
+              "text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit."
+            },
+            {
+              "name": "Kira Wood",
+              "role": "Design",
+              "text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit."
+            }
+          ],
+          "animation": { "scroll": "fadeInUp" }
+        },
+        {
+          "type": "footer",
+          "columns": [
+            {
+              "title": "Contact",
+              "items": [
+                "1-888-123-456",
+                "school@gmail.com",
+                "Request a free quote",
+                "Schedule of lessons"
+              ]
+            },
+            {
+              "title": "About Us",
+              "items": [
+                "Mission & Philosophy",
+                "Faculty Directory",
+                "Photos and Videos"
+              ]
+            },
+            {
+              "title": "Links",
+              "items": ["School Email", "Student Portal", "Summer Teacher"]
+            },
+            {
+              "title": "More",
+              "items": ["News", "Courses", "Events"]
+            }
+          ],
+          "animation": { "scroll": "fadeIn" }
+        }
+      ]
+    }
+  }
+  
